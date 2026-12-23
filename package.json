@@ -72,7 +72,8 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "clean": "rm -rf dist",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "demo:build": "npm run build && node demo/build.mjs"
   },
   "peerDependencies": {
     "react": ">=16.8.0",
@@ -86,7 +87,9 @@
   "devDependencies": {
     "@types/react": "^18.2.0",
     "@types/react-native": "^0.72.0",
+    "esbuild": "0.27.7",
     "react": "^18.2.0",
+    "react-dom": "18.2.0",
     "react-native": "^0.73.0",
     "tsup": "^8.0.0",
     "typescript": "^5.3.0",

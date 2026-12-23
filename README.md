@@ -119,3 +119,15 @@ function App() {
 ## License
 
 MIT
+
+## React Demo
+
+Run `npm ci`, then `npm run demo:build`. Serve the generated site with
+`python3 -m http.server 4173 --directory demo/dist` and open
+[localhost:4173](http://localhost:4173). The page shows the live calendar and
+the React component source together.
+
+To host it with GitHub Pages, select **GitHub Actions** under **Settings → Pages**
+and run **React demo on GitHub Pages** from the **Actions** tab. The workflow
+deploys the static files in `demo/dist`. You can also upload those files to a
+separate Pages repository if you want to keep this repository private.
